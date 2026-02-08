@@ -3,13 +3,47 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --card-bg: #ffffff;
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  --card-hover-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  --primary: #464038;
+  --primary-hover: #1d4ed8;
+  --secondary: #E0D7C8;
+  --text-main: #1f2937;
+  --text-muted: #6b7280;
+  --sale-bg: #ef4444;
+  --star-color: #f59e0b;
 }
+
+[data-theme='dark'] {
+  --card-bg: #1f2937;
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  --card-hover-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+  --text-main: #f3f4f6;
+  --text-muted: #9ca3af;
+}
+
+
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-arimo: var(--font-arimo);
+  --font-fedra-sans-normal: var(--font-fedra-sans-normal);
+  --font-fedra-sans-book: var(--font-fedra-sans-book);
+  --color-secondary: var(--secondary);
+  --color-primary: var(--primary);
+  --breakpoint-lg: 1200px;
+  --breakpoint-md: 768px;
+  --breakpoint-sm: 640px;
+}
+
+.div-container {
+  max-width: 73.125rem;
+  margin: 0 auto;
+  padding: 0 1rem;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,10 +51,4 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
 }
